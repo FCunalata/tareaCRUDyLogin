@@ -3,7 +3,7 @@
 "ServerUrl": "https://localhost:56500",
 "RedirectUrl": "",
 "LaunchCommand": "npm start",
-"WorkingDirectory": "Z:\\Uniandes\\Estudiantes\\Aplicaciones Web\\MS2025\\Angular\\AngularApp\\AngularApp.Server\\..\\angularapp.client",
+"WorkingDirectory": "C:\\Users\\SEVILLA\\Desktop\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\..\\angularapp.client",
 "MaxTimeoutInSeconds": "120",
 "KeepRunning": "false"
 }
