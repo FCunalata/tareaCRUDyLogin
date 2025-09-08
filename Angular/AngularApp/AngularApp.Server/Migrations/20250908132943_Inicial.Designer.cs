@@ -11,8 +11,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace AngularApp.Server.Migrations
 {
     [DbContext(typeof(ServerDbContext))]
-    [Migration("20250907223114_migracion1")]
-    partial class migracion1
+    [Migration("20250908132943_Inicial")]
+    partial class Inicial
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
