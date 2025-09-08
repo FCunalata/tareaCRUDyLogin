@@ -485,3 +485,4 @@ C:\Users\SEVILLA\Desktop\TareaVero\web\Angular\AngularApp\AngularApp.Server\obj\
 C:\Users\SEVILLA\Desktop\TareaVero\web\Angular\AngularApp\AngularApp.Server\obj\Debug\net8.0\AngularApp.Server.pdb
 C:\Users\SEVILLA\Desktop\TareaVero\web\Angular\AngularApp\AngularApp.Server\obj\Debug\net8.0\AngularApp.Server.genruntimeconfig.cache
 C:\Users\SEVILLA\Desktop\TareaVero\web\Angular\AngularApp\AngularApp.Server\obj\Debug\net8.0\ref\AngularApp.Server.dll
+C:\Users\SEVILLA\Desktop\TareaVero\web\Angular\AngularApp\AngularApp.Server\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
