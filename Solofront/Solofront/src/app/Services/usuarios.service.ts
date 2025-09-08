@@ -5,7 +5,7 @@ import { Injectable } from '@angular/core';
   providedIn: 'root',
 })
 export class UsuariosService {
-  private readonly rutaAPI = 'https://localhost:7112/api/Usuarios';
+  private readonly rutaAPI = 'https://localhost:5261/api/Usuarios';
   constructor(private http: HttpClient) {}
 
   login(email: string, password: string) {

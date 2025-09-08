@@ -84,16 +84,6 @@ namespace AngularApp.Server.Controllers
             return CreatedAtAction("GetUsuariosModel", new { id = usuariosModel.Id }, usuariosModel);
         }
 
-        [HttpPost(Name ="login")]
-        public async Task<ActionResult<UsuariosModel>> login(string email, string pwd)
-        {
-            
-            var uid = _context.UsuariosModel.Where(u => u.correo == email && u.pwd == pwd).FirstOrDefault();
-            
-
-            return Ok(uid);
-        }
-
         // DELETE: api/Usuarios/5
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteUsuariosModel(int id)
@@ -113,6 +103,59 @@ namespace AngularApp.Server.Controllers
         private bool UsuariosModelExists(int id)
         {
             return _context.UsuariosModel.Any(e => e.Id == id);
+        }
+
+
+        // LOGIN CORREGIDO - método nuevo
+        [HttpPost("login")]
+        public async Task<ActionResult<LoginResponse>> Login([FromBody] LoginRequest loginRequest)
+        {
+            try
+            {
+                if (string.IsNullOrEmpty(loginRequest.Email) || string.IsNullOrEmpty(loginRequest.Password))
+                {
+                    return BadRequest(new LoginResponse
+                    {
+                        Success = false,
+                        Message = "Email y contraseña son requeridos"
+                    });
+                }
+
+                // Buscar usuario de forma asíncrona
+                var usuario = await _context.UsuariosModel
+                    .FirstOrDefaultAsync(u => u.correo == loginRequest.Email && u.pwd == loginRequest.Password);
+
+                if (usuario == null)
+                {
+                    return Ok(new LoginResponse
+                    {
+                        Success = false,
+                        Message = "Credenciales incorrectas"
+                    });
+                }
+
+                // Login exitoso
+                return Ok(new LoginResponse
+                {
+                    Success = true,
+                    Message = "Login exitoso",
+                    User = new UsuarioData
+                    {
+                        Id = usuario.Id,
+                        Nombre = usuario.nombre,
+                        Correo = usuario.correo
+                    },
+                    Token = "token-temporal" // Temporal, luego implementarás JWT
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new LoginResponse
+                {
+                    Success = false,
+                    Message = "Error interno del servidor: "
+                });
+            }
         }
     }
 }

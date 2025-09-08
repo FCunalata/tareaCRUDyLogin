@@ -7,7 +7,7 @@ import { IProveedor } from '../interfases/iproveedor';
   providedIn: 'root',
 })
 export class ProveedorService {
-  private readonly rutaAPI = 'https://localhost:7112/api/Proveedor';
+  private readonly rutaAPI = 'https://localhost:5261/api/Proveedor';
   constructor(private http: HttpClient) {}
 
   todos(): Observable<IProveedor[]> {
