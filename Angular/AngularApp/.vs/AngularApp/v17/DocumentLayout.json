@@ -1,18 +1,42 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\",
+  "WorkspaceRootPath": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|d:\\escritorio\\tareavero\\web\\angular\\angularapp\\angularapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\diego\\desktop\\tarea\\tareavero\\web\\angular\\angularapp\\angularapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|d:\\escritorio\\tareavero\\web\\angular\\angularapp\\angularapp.server\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\diego\\desktop\\tarea\\tareavero\\web\\angular\\angularapp\\angularapp.server\\controllers\\sucursalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\controllers\\sucursalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|d:\\escritorio\\tareavero\\web\\angular\\angularapp\\angularapp.server\\model\\usuariosmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\diego\\desktop\\tarea\\tareavero\\web\\angular\\angularapp\\angularapp.server\\model\\sucursalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\model\\sucursalmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\diego\\desktop\\tarea\\tareavero\\web\\angular\\angularapp\\angularapp.server\\data\\serverdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\data\\serverdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\diego\\desktop\\tarea\\tareavero\\web\\angular\\angularapp\\angularapp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\diego\\desktop\\tarea\\tareavero\\web\\angular\\angularapp\\angularapp.server\\model\\usuariosmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\model\\usuariosmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\diego\\desktop\\tarea\\tareavero\\web\\angular\\angularapp\\angularapp.server\\angularapp.server.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\angularapp.server.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\diego\\desktop\\tarea\\tareavero\\web\\angular\\angularapp\\angularapp.server\\model\\clientesmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\model\\clientesmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\diego\\desktop\\tarea\\tareavero\\web\\angular\\angularapp\\angularapp.server\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,11 +46,15 @@
       "DocumentGroups": [
         {
           "DockedHeight": 720,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
               "$type": "Bookmark",
@@ -34,43 +62,119 @@
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SucursalController.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\SucursalController.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Controllers\\SucursalController.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\SucursalController.cs",
+              "RelativeToolTip": "AngularApp.Server\\Controllers\\SucursalController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T19:34:42.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServerDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Data\\ServerDbContext.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Data\\ServerDbContext.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Data\\ServerDbContext.cs",
+              "RelativeToolTip": "AngularApp.Server\\Data\\ServerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T19:17:56.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AngularApp.Server.http",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\AngularApp.Server.http",
+              "RelativeDocumentMoniker": "AngularApp.Server\\AngularApp.Server.http",
+              "ToolTip": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\AngularApp.Server.http",
+              "RelativeToolTip": "AngularApp.Server\\AngularApp.Server.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-08T19:17:28.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientesModel.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Model\\ClientesModel.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Model\\ClientesModel.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Model\\ClientesModel.cs",
+              "RelativeToolTip": "AngularApp.Server\\Model\\ClientesModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T19:16:19.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "AngularApp.Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\appsettings.json",
+              "RelativeToolTip": "AngularApp.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-08T19:07:01.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SucursalModel.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Model\\SucursalModel.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Model\\SucursalModel.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Model\\SucursalModel.cs",
+              "RelativeToolTip": "AngularApp.Server\\Model\\SucursalModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T19:01:41.31Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Program.cs",
               "RelativeDocumentMoniker": "AngularApp.Server\\Program.cs",
-              "ToolTip": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Program.cs",
               "RelativeToolTip": "AngularApp.Server\\Program.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-08T15:05:15.02Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "UsuariosController.cs",
-              "DocumentMoniker": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\UsuariosController.cs",
               "RelativeDocumentMoniker": "AngularApp.Server\\Controllers\\UsuariosController.cs",
-              "ToolTip": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\UsuariosController.cs",
               "RelativeToolTip": "AngularApp.Server\\Controllers\\UsuariosController.cs",
               "ViewState": "AgIAAIAAAAAAAAAAAAAAwA8AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T13:58:36.81Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-08T13:58:36.81Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "UsuariosModel.cs",
-              "DocumentMoniker": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Model\\UsuariosModel.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Model\\UsuariosModel.cs",
               "RelativeDocumentMoniker": "AngularApp.Server\\Model\\UsuariosModel.cs",
-              "ToolTip": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Model\\UsuariosModel.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\Model\\UsuariosModel.cs",
               "RelativeToolTip": "AngularApp.Server\\Model\\UsuariosModel.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAgwA0AAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-08T13:57:56.124Z"
             }
@@ -90,11 +194,11 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         },

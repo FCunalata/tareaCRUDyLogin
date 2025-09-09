@@ -40,7 +40,7 @@ namespace AngularApp.Server.Migrations
                 .Annotation("MySql:CharSet", "utf8mb4");
 
             migrationBuilder.CreateTable(
-                name: "Proveedor",
+                name: "Sucursal",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "int", nullable: false)
@@ -54,7 +54,7 @@ namespace AngularApp.Server.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_Proveedor", x => x.Id);
+                    table.PrimaryKey("PK_Sucursal", x => x.Id);
                 })
                 .Annotation("MySql:CharSet", "utf8mb4");
 
@@ -85,7 +85,7 @@ namespace AngularApp.Server.Migrations
                 name: "Clientes");
 
             migrationBuilder.DropTable(
-                name: "Proveedor");
+                name: "Sucursal");
 
             migrationBuilder.DropTable(
                 name: "UsuariosModel");

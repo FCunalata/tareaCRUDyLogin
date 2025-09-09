@@ -1,20 +1,20 @@
 import { HttpClient, HttpErrorResponse } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { catchError, Observable, throwError } from 'rxjs';
-import { IProveedor } from '../interfases/iproveedor';
+import { ISucursal} from '../interfases/isucursal';
 
 @Injectable({
   providedIn: 'root',
 })
-export class ProveedorService {
-  private readonly rutaAPI = 'https://localhost:5261/api/Proveedor';
+export class SucursalService {
+  private readonly rutaAPI = 'http://localhost:5261/api/Sucursal';
   constructor(private http: HttpClient) {}
 
-  todos(): Observable<IProveedor[]> {
-    var proveedor = this.http
-      .get<IProveedor[]>(this.rutaAPI)
+  todos(): Observable<ISucursal[]> {
+    var sucursal = this.http
+      .get<ISucursal[]>(this.rutaAPI)
       .pipe(catchError(this.manejoErrores));
-    return proveedor;
+    return sucursal;
   }
   manejoErrores(error: HttpErrorResponse) {
     const msg = error.error?.message || error.statusText || 'Error de red';
@@ -23,22 +23,22 @@ export class ProveedorService {
     });
   }
 
-  guardarProveedor(proveedor: IProveedor): Observable<IProveedor> {
+  guardarSucursal(sucursal: ISucursal): Observable<ISucursal> {
     return this.http
-      .post<IProveedor>(this.rutaAPI, proveedor)
+      .post<ISucursal>(this.rutaAPI, sucursal)
       .pipe(catchError(this.manejoErrores));
   }
-  actualizarProveedor(proveedor: IProveedor): Observable<IProveedor> {
+  actualizarSucursal(sucursal: ISucursal): Observable<ISucursal> {
     return this.http
-      .put<IProveedor>(`${this.rutaAPI}/${proveedor.id}`, proveedor)
+      .put<ISucursal>(`${this.rutaAPI}/${sucursal.id}`, sucursal)
       .pipe(catchError(this.manejoErrores));
   }
-  unproveedor(id: number): Observable<IProveedor> {
+  unsucursal(id: number): Observable<ISucursal> {
     return this.http
-      .get<IProveedor>(`${this.rutaAPI}/${id}`)
+      .get<ISucursal>(`${this.rutaAPI}/${id}`)
       .pipe(catchError(this.manejoErrores));
   }
-  eliminarProveedor(id:number): Observable<number>{
+  eliminarSucursal(id:number): Observable<number>{
     return this.http
       .delete<number>(`${this.rutaAPI}/${id}`)
       .pipe(catchError(this.manejoErrores));

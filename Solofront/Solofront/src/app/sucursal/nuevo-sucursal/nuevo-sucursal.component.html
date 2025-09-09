@@ -7,7 +7,7 @@
 -->
 <div class="container">
   <h1>{{ titulo_formulario }}</h1>
-  <form [formGroup]="proveedorforms" (ngSubmit)="guardarProveedor()" novalidate>
+  <form [formGroup]="sucursalforms" (ngSubmit)="guardarSucursal()" novalidate>
     <div class="form-group">
       <label for="nombres">Nombre</label>
       <input
@@ -20,8 +20,8 @@
       <div
         class="invalid-feedback d-block"
         *ngIf="
-          proveedorforms.get('nombres')?.touched &&
-          proveedorforms.get('nombres')?.invalid
+          sucursalforms.get('nombres')?.touched &&
+          sucursalforms.get('nombres')?.invalid
         "
       >
         El nombre es requerido.
@@ -52,7 +52,7 @@
     <button
       type="submit"
       class="btn btn-primary"
-      [disabled]="!proveedorforms.valid"
+      [disabled]="!sucursalforms.valid"
     >
       Guardar
     </button>

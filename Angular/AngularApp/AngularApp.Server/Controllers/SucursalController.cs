@@ -7,47 +7,47 @@ namespace AngularApp.Server.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class ProveedorController : ControllerBase
+    public class SucursalController : ControllerBase
     {
         private readonly ServerDbContext _context;
 
-        public ProveedorController(ServerDbContext context)
+        public SucursalController(ServerDbContext context)
         {
             _context = context;
         }
 
-        // GET: api/Proveedor
+        // GET: api/Sucursal
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<ProveedorModel>>> GetProveedor()
+        public async Task<ActionResult<IEnumerable<SucursalModel>>> GetProveedor()
         {
-            return await _context.Proveedor.ToListAsync();
+            return await _context.Sucursal.ToListAsync();
         }
 
         // GET: api/Proveedor/5
         [HttpGet("{id}")]
-        public async Task<ActionResult<ProveedorModel>> GetProveedorModel(int id)
+        public async Task<ActionResult<SucursalModel>> GetSucursalModel(int id)
         {
-            var proveedorModel = await _context.Proveedor.FindAsync(id);
+            var sucursalModel = await _context.Sucursal.FindAsync(id);
 
-            if (proveedorModel == null)
+            if (sucursalModel == null)
             {
                 return NotFound();
             }
 
-            return proveedorModel;
+            return sucursalModel;
         }
 
         // PUT: api/Proveedor/5
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
         [HttpPut("{id}")]
-        public async Task<IActionResult> PutProveedorModel(int id, ProveedorModel proveedorModel)
+        public async Task<IActionResult> PutSucursalModelModel(int id, SucursalModel sucursalModel)
         {
-            if (id != proveedorModel.Id)
+            if (id != sucursalModel.Id)
             {
                 return BadRequest(); //500
             }
 
-            _context.Entry(proveedorModel).State = EntityState.Modified;
+            _context.Entry(sucursalModel).State = EntityState.Modified;
 
             try
             {
@@ -55,7 +55,7 @@ namespace AngularApp.Server.Controllers
             }
             catch (DbUpdateConcurrencyException)
             {
-                if (!ProveedorModelExists(id))
+                if (!SucursalModelExists(id))
                 {
                     return NotFound(); //404
                 }
@@ -65,39 +65,39 @@ namespace AngularApp.Server.Controllers
                 }
             }
 
-            return Ok(proveedorModel);  //200
+            return Ok(sucursalModel);  //200
         }
 
-        // POST: api/Proveedor
+        // POST: 
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
         [HttpPost]
-        public async Task<ActionResult<ProveedorModel>> PostProveedorModel(ProveedorModel proveedorModel)
+        public async Task<ActionResult<SucursalModel>> PostSucursalModel(SucursalModel sucursalModel)
         {
-            _context.Proveedor.Add(proveedorModel);
+            _context.Sucursal.Add(sucursalModel);
             await _context.SaveChangesAsync();
 
-            return CreatedAtAction("GetProveedorModel", new { id = proveedorModel.Id }, proveedorModel);
+            return CreatedAtAction("GetSucursalModel", new { id = sucursalModel.Id }, sucursalModel);
         }
 
-        // DELETE: api/Proveedor/5
+        // DELETE: api/Sucursal/5
         [HttpDelete("{id}")]
-        public async Task<IActionResult> DeleteProveedorModel(int id)
+        public async Task<IActionResult> DeleteSucursalModel(int id)
         {
-            var proveedorModel = await _context.Proveedor.FindAsync(id);
-            if (proveedorModel == null)
+            var sucursalModel = await _context.Sucursal.FindAsync(id);
+            if (sucursalModel == null)
             {
                 return NotFound();
             }
 
-            _context.Proveedor.Remove(proveedorModel);
+            _context.Sucursal.Remove(sucursalModel);
             await _context.SaveChangesAsync();
 
             return Ok(id);
         }
 
-        private bool ProveedorModelExists(int id)
+        private bool SucursalModelExists(int id)
         {
-            return _context.Proveedor.Any(e => e.Id == id);
+            return _context.Sucursal.Any(e => e.Id == id);
         }
     }
 }

@@ -4,8 +4,8 @@ import { UsuariosComponent } from './Administracion/usuarios/usuarios.component'
 import { RolesComponent } from './Administracion/roles/roles.component';
 import { AccesosComponent } from './Administracion/accesos/accesos.component';
 import { NuevoClienteComponent } from './cliente/nuevo-cliente/nuevo-cliente.component';
-import { ProveedorComponent } from './proveedor/proveedor.component';
-import { NuevoProveedorComponent } from './proveedor/nuevo-proveedor/nuevo-proveedor.component';
+import { SucursalComponent } from './sucursal/sucursal.component';
+import { NuevoSucursalComponent } from './sucursal/nuevo-sucursal/nuevo-sucursal.component';
 import { authGuard } from './guards/auth.guard';
 import { LoginComponent } from './login/login.component';
 
@@ -17,13 +17,13 @@ export const routes: Routes = [
   },
   {
     path: '',
-    redirectTo: 'login', // ← Redirige a login por defecto
+    redirectTo: 'login', 
     pathMatch: 'full'
   },
   {
     path: 'clientes',
     component: ClienteComponent,
-    canActivate: [authGuard], // ← Protege la ruta
+    canActivate: [authGuard], 
     pathMatch: 'full',
   },
   {
@@ -39,20 +39,20 @@ export const routes: Routes = [
     pathMatch: 'full',
   },
   {
-    path: 'proveedor',
-    component: ProveedorComponent,
+    path: 'sucursal',
+    component: SucursalComponent,
     canActivate: [authGuard],
     pathMatch: 'full',
   },
   {
-    path: 'nuevo-proveedor',
-    component: NuevoProveedorComponent,
+    path: 'nuevo-sucursal',
+    component: NuevoSucursalComponent,
     canActivate: [authGuard],
     pathMatch: 'full',
   },
   {
-    path: 'editar-proveedor/:parametro',
-    component: NuevoProveedorComponent,
+    path: 'editar-sucursal/:parametro',
+    component: NuevoSucursalComponent,
     canActivate: [authGuard],
     pathMatch: 'full',
   },

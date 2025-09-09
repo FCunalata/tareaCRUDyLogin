@@ -52,7 +52,7 @@ namespace AngularApp.Server.Migrations
                     b.ToTable("Clientes");
                 });
 
-            modelBuilder.Entity("AngularApp.Server.Model.ProveedorModel", b =>
+            modelBuilder.Entity("AngularApp.Server.Model.SucursalModel", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -71,7 +71,7 @@ namespace AngularApp.Server.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Proveedor");
+                    b.ToTable("Sucursal");
                 });
 
             modelBuilder.Entity("AngularApp.Server.Model.UsuariosModel", b =>

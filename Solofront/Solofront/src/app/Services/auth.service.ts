@@ -24,7 +24,7 @@ export class AuthService {
           localStorage.setItem('currentUser', JSON.stringify(response.user));
           localStorage.setItem('authToken', response.token || 'temp-token');
           this.currentUserSubject.next(response.user);
-          this.router.navigate(['/proveedor']); // ← Redirige después del login exitoso
+          this.router.navigate(['/sucursal']); // ← Redirige después del login exitoso
         }
       })
     );

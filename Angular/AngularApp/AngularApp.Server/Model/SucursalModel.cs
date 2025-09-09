@@ -1,6 +1,6 @@
 ﻿namespace AngularApp.Server.Model
 {
-    public class ProveedorModel
+    public class SucursalModel
     {
         public int Id { get; set; }
         public string Nombres { get; set; }

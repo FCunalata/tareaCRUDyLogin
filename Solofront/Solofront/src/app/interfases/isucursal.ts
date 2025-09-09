@@ -1,4 +1,4 @@
-export interface IProveedor {
+export interface ISucursal {
     id:number
     nombres:string
     direccion: string

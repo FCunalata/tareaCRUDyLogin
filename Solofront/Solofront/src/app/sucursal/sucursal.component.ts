@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
-import { IProveedor } from '../interfases/iproveedor';
-import { ProveedorService } from '../Services/proveedor.service';
+import { ISucursal } from '../interfases/isucursal';
+import { SucursalService } from '../Services/sucursal.service';
 import { CommonModule } from '@angular/common';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
@@ -8,29 +8,29 @@ import { RouterLink } from '@angular/router';
 declare const Swal:any;
 
 @Component({
-  selector: 'app-proveedor',
+  selector: 'app-sucursal',
   imports: [CommonModule, FormsModule, ReactiveFormsModule, RouterLink],
-  templateUrl: './proveedor.component.html',
-  styleUrl: './proveedor.component.css'
+  templateUrl: './sucursal.component.html',
+  styleUrl: './sucursal.component.css'
 })
-export class ProveedorComponent {
-  lista_proveedor$!: IProveedor[];
+export class SucursalComponent {
+  lista_sucursal$!: ISucursal[];
 
-  constructor(private proveedorServicio: ProveedorService) {}
+  constructor(private sucursalServicio: SucursalService) {}
 
   ngOnInit() {
     this.cargaTabla();
   }
   cargaTabla() {
-    this.proveedorServicio.todos().subscribe((proveedor) => {
-      this.lista_proveedor$ = proveedor;
+    this.sucursalServicio.todos().subscribe((sucursal) => {
+      this.lista_sucursal$ = sucursal;
     });
   }
 
-  eliminarProveedor(id: number) {
+  eliminarSucursal(id: number) {
     Swal.fire({
-      title: 'Proveedor',
-      text: 'Esta seguro que desea eliminar este Proveedor?',
+      title: 'Sucursal',
+      text: 'Esta seguro que desea eliminar esta Sucursal?',
       icon: 'question',
       showCancelButton: true,
       confirmButtonColor: '#d33',
@@ -38,11 +38,11 @@ export class ProveedorComponent {
       confirmButtonText: 'Eliminar!!!!!!',
     }).then((result: any) => {
       if (result.isConfirmed) {
-        this.proveedorServicio.eliminarProveedor(id).subscribe((id) => {
+        this.sucursalServicio.eliminarSucursal(id).subscribe((id) => {
           if (id > 0) {
             this.cargaTabla();
             Swal.fire(
-              'Proveedor Eliminado!',
+              'Sucursal Eliminado!',
               'Gracias por confiar en nuestros servicios!.',
               'success'
             );
@@ -53,9 +53,9 @@ export class ProveedorComponent {
   }
 
   variables_sesion(id: number) {
-    sessionStorage.setItem('id_proveedor', id.toString());
+    sessionStorage.setItem('id_sucursal', id.toString());
   }
   eliminarvariable() {
-    sessionStorage.removeItem('id_proveedor');
+    sessionStorage.removeItem('id_sucursal');
   }
 }

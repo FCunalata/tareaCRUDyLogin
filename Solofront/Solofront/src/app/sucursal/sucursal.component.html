@@ -3,13 +3,13 @@
     <button
       type="button"
       class="btn btno-utline-dark"
-      routerLink="/nuevo-proveedor"
+      routerLink="/nuevo-sucursal"
     >
-      Nuevo Proveedor
+      Nuevo Sucursal
     </button>
 
     <div class="header">
-      <h1><h1>Lista de Proveedor</h1></h1>
+      <h1><h1>Lista de Sucursales</h1></h1>
     </div>
   </div>
   <div class="row">
@@ -24,27 +24,27 @@
         </tr>
       </thead>
       <tbody>
-        <tr *ngFor="let proveedor of lista_proveedor$; let i = index">
+        <tr *ngFor="let sucursal of lista_sucursal$; let i = index">
           <td>{{ i + 1 }}</td>
-          <td>{{ proveedor.nombres }}</td>
-          <td>{{ proveedor.direccion }}</td>
-          <td>{{ proveedor.telefono }}</td>
+          <td>{{ sucursal.nombres }}</td>
+          <td>{{ sucursal.direccion }}</td>
+          <td>{{ sucursal.telefono }}</td>
           <td>
             <button
               class="btn btn-outline-success"
-              routerLink="/editar-proveedor/{{ proveedor.id }}"
+              routerLink="/editar-sucursal/{{ sucursal.id }}"
             >
               Editar
             </button>
             <button
               class="btn btn-outline-danger"
-              (click)="eliminarProveedor(proveedor.id!)"
+              (click)="eliminarSucursal(sucursal.id!)"
             >
               Eliminar
             </button>
             <button
               class="btn btn-outline-danger"
-              (click)="variables_sesion(proveedor.id!)"
+              (click)="variables_sesion(sucursal.id!)"
             >
               Varaibles
             </button>
@@ -67,16 +67,16 @@
         </tr>
       </thead>
       <tbody>
-        @for(proveedor of lista_proveedor$; track proveedor.id; let i = $index){
+        @for(sucursal of lista_sucursal$; track sucursal.id; let i = $index){
         <tr>
           <td>{{ i + 1 }}</td>
-          <td>{{ proveedor.nombres }}</td>
-          <td>{{ proveedor.direccion }}</td>
-          <td>{{ proveedor.telefono }}</td>
+          <td>{{ sucursal.nombres }}</td>
+          <td>{{ sucursal.direccion }}</td>
+          <td>{{ sucursal.telefono }}</td>
           <td>
             <button
               class="btn btn-outline-success"
-              routerLink="/editar-proveedor/{{ proveedor.id }}"
+              routerLink="/editar-sucursal/{{ sucursal.id }}"
             >
               Editar
             </button>

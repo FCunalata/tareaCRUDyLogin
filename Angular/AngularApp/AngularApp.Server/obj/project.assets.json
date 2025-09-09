@@ -6722,23 +6722,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\ferna\\.nuget\\packages\\": {},
+    "C:\\Users\\DIEGO\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\AngularApp.Server.csproj",
+      "projectUniqueName": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\AngularApp.Server.csproj",
       "projectName": "AngularApp.Server",
-      "projectPath": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\AngularApp.Server.csproj",
-      "packagesPath": "C:\\Users\\ferna\\.nuget\\packages\\",
-      "outputPath": "D:\\Escritorio\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\obj\\",
+      "projectPath": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\AngularApp.Server.csproj",
+      "packagesPath": "C:\\Users\\DIEGO\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\DIEGO\\Desktop\\tarea\\TareaVero\\web\\Angular\\AngularApp\\AngularApp.Server\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\ferna\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\DIEGO\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],

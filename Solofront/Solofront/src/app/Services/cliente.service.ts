@@ -7,7 +7,7 @@ import { ICliente } from '../interfases/icliente';
   providedIn: 'root',
 })
 export class ClienteService {
-  private readonly rutaAPI = 'https://localhost:5261/api/Clientes';
+  private readonly rutaAPI = 'http://localhost:5261/api/Clientes';
   constructor(private http: HttpClient) {}
 
   todos(): Observable<ICliente[]> {
